@@ -11,6 +11,10 @@
   },
   "homepage": "https://protocolecerveau.com/outils/fiche-business-ia/",
   "repository": "https://github.com/protocolecerveau/fiche-business",
+  "documentationUrl": "https://github.com/protocolecerveau/fiche-business#readme",
+  "supportUrl": "mailto:contact@protocolecerveau.com",
+  "privacyPolicyUrl": "https://protocolecerveau.com/confidentialite/",
+  "termsOfServiceUrl": "https://github.com/protocolecerveau/fiche-business/blob/main/LICENSE",
   "license": "MIT",
   "keywords": [
     "fiche business",

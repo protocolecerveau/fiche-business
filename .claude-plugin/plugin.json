@@ -1,0 +1,15 @@
+{
+  "name": "protocole-cerveau-fiche-business",
+  "displayName": "Fiche business (Protocole Cerveau)",
+  "version": "1.0.0",
+  "description": "Ta fiche business en 6 questions, en français : ton activité, tes vrais prix, tes clients, ta façon de parler. Claude la relit avant chaque réponse.",
+  "author": {
+    "name": "Protocole Cerveau",
+    "email": "contact@protocolecerveau.com",
+    "url": "https://protocolecerveau.com"
+  },
+  "homepage": "https://protocolecerveau.com/outils/fiche-business-ia/",
+  "repository": "https://github.com/protocolecerveau/fiche-business",
+  "license": "MIT",
+  "keywords": ["fiche business", "entrepreneur", "francais", "business", "contexte"]
+}

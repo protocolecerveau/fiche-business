@@ -20,16 +20,17 @@ Une page courte, en fichier `fiche-business.md`. Exemple complet : [exemples/ate
 
 ## L'installer
 
-**Claude Code**
-```bash
-git clone https://github.com/protocolecerveau/fiche-business ~/.claude/skills/fiche-business
-```
-Puis dans Claude Code : « crée ma fiche business ».
-
 **Claude (app ou claude.ai, offres Pro et plus)**
-1. Télécharge ce dépôt en zip (bouton « Code », puis « Download ZIP »).
+1. Télécharge [fiche-business.zip](https://github.com/protocolecerveau/fiche-business/releases/latest/download/fiche-business.zip).
 2. Dans Claude : Réglages, Capacités, Skills, « Importer une skill », et choisis le zip.
 3. Écris : « crée ma fiche business ».
+
+**Claude Code**
+```bash
+git clone https://github.com/protocolecerveau/fiche-business /tmp/fiche-business
+cp -R /tmp/fiche-business/skills/fiche-business ~/.claude/skills/
+```
+Puis dans Claude Code : « crée ma fiche business ».
 
 **Sans skill** : l'outil en ligne fait la même fiche dans ton navigateur, sans compte : [protocolecerveau.com/outils/fiche-business-ia](https://protocolecerveau.com/outils/fiche-business-ia/?src=github-fiche-business).
 
@@ -46,4 +47,4 @@ MIT. Tu peux l'utiliser, la modifier et la partager librement.
 
 ---
 
-**In English** : a free Claude skill that interviews a French-speaking business owner in 6 questions and writes a one-page business profile (offer, real prices, customers, tone) that Claude rereads before every answer. Install it in `~/.claude/skills/fiche-business`, then ask « crée ma fiche business ».
+**In English** : a free Claude skill that interviews a French-speaking business owner in 6 questions and writes a one-page business profile (offer, real prices, customers, tone) that Claude rereads before every answer. Install the `skills/fiche-business` folder in `~/.claude/skills/`, or upload the release zip in Claude, then ask « crée ma fiche business ».
